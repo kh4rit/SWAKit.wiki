@@ -17,10 +17,10 @@ This object represent all actions, that will be used to change any information i
 
 ## Connected items
 
-- enum ActionType
+- `enum ActionType`
 
-    Current Action Types (likely to be change):
-    * submit
-    * jsAction
-    * httpTransition
-    * ajax
+    Current Action Types (likely to change):
+    * `submit`
+    * `jsAction`
+    * `httpTransition`
+    * `ajax`
