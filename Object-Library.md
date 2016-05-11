@@ -8,12 +8,16 @@
 
 # WebObject
 
-Basic parent object for all web objects (like form of button).
+Basic parent object for all web objects (like form or button).
 
 
 # Action
 
 This object represent all actions, that will be used to change any information in your app.
+
+## Status
+
+High. Likely to be in SWAKit.
 
 ## Connected items
 
