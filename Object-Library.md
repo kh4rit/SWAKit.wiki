@@ -1,4 +1,4 @@
-# Objects
+# Classes
 
 * [WebObject](#webobject)
 * [Action](#action)
@@ -29,6 +29,6 @@ This object represent all actions, that will be used to change any information i
     * `httpTransition`
     * `ajax`
 
-- Button
+- `class Button`
 
     Actions are usually connected to buttons with Button.action property.
