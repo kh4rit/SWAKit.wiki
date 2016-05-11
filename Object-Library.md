@@ -1,4 +1,4 @@
-# List of objects
+# Objects
 
 * [WebObject](#webobject)
 * [Action](#action)
@@ -6,20 +6,20 @@
 * Button
 * Field
 
-# WebObject
+## WebObject
 
 Basic parent object for all web objects (like form or button).
 
 
-# Action
+## Action
 
 This object represent all actions, that will be used to change any information in your app.
 
-## Status
+### Status
 
 **High**. Likely to be in SWAKit.
 
-## Connected items
+### Connected items
 
 - `enum ActionType`
 
