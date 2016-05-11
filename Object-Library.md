@@ -30,4 +30,5 @@ This object represent all actions, that will be used to change any information i
     * `ajax`
 
 - Button
+
     Actions are usually connected to buttons with Button.action property.
