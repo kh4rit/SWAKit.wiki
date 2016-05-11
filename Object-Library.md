@@ -1,6 +1,4 @@
-# Object Library
-
-## List of objects
+# List of objects
 
 * [WebObject](#webobject)
 * Action
@@ -8,6 +6,6 @@
 * Button
 * Field
 
-## WebObject
+# WebObject
 
 Basic parent object for all web objects (like form of button).
