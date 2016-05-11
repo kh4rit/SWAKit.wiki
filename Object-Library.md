@@ -17,7 +17,7 @@ This object represent all actions, that will be used to change any information i
 
 ## Status
 
-High. Likely to be in SWAKit.
+**High**. Likely to be in SWAKit.
 
 ## Connected items
 
