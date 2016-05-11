@@ -2,7 +2,7 @@
 
 ## List of objects
 
-* [WebObject](#WebObject)
+* [WebObject](#webobject)
 * Action
 * Form
 * Button
